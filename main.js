@@ -28,3 +28,17 @@ console.log(friendName);
 console.log(typeof friendName);
 
 //****Non-Primitive Datatype *****
+
+// Function
+
+function info() {
+  console.log("My name is Foysal");
+}
+info();
+
+// Array
+
+let cars = ["Toyota", "Honda", "Hyundai", "Kia", "Ford"];
+console.log(cars[(0, 3, 1)]); // Ami cacchilam 3ta cars er e nam asbe
+
+// Object
