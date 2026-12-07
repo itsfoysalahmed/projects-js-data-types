@@ -50,3 +50,32 @@ let student = {
 console.log("Contact Number:" + student.contactNumber);
 console.log("Id:" + student.id);
 console.log("Name:" + student.name);
+
+//  Home work
+
+var country = "Bangladesh";
+console.log(country);
+
+country = "India";
+console.log(country);
+
+//Global
+const fName = "Foysal Ahmed";
+{
+  console.log(fName);
+}
+
+// Block
+
+{
+  const a = "This is block scope";
+}
+// console.log(a);
+{
+  let b = "This is block scope";
+}
+// console.log(b);
+{
+  var c = "This is block scope";
+}
+console.log(c);
