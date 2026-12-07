@@ -42,3 +42,11 @@ let cars = ["Toyota", "Honda", "Hyundai", "Kia", "Ford"];
 console.log(cars[(0, 3, 1)]); // Ami cacchilam 3ta cars er e nam asbe
 
 // Object
+let student = {
+  name: "Foysal",
+  id: 123456,
+  contactNumber: 1804239120,
+};
+console.log("Contact Number:" + student.contactNumber);
+console.log("Id:" + student.id);
+console.log("Name:" + student.name);
