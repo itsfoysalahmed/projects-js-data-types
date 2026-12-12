@@ -1,0 +1,127 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f6f9;
+  color: #1f2937;
+  padding: 32px 16px;
+}
+.homework-container {
+  max-width: 860px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  border-radius: 15px;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  padding: 24px 72px;
+}
+.page-title {
+  font-size: 25px;
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+
+.flx {
+  display: flex;
+  gap: 14px;
+  padding: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-bottom: 5px;
+}
+
+.btn {
+  background-color: #e03c28;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 11px 18px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition:
+    background-color 0.2s ease,
+    transform 0.15s ease;
+  text-transform: uppercase;
+}
+.btn:hover {
+  background-color: red;
+  transform: translateY(-2px);
+}
+.counter-box {
+  display: flex;
+  justify-content: space-between;
+}
+.counter-flex {
+  display: flex;
+  gap: 20px;
+}
+.section-heading {
+  font-size: 15px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #111827;
+  margin-bottom: 13px;
+}
+
+.meta-time {
+  display: flex;
+  justify-content: flex-start;
+  margin-top: 12px;
+  gap: 38px;
+  font-weight: 700;
+}
+
+/* Html calcluter */
+
+.cll {
+  max-width: 398px;
+  margin: 0 auto;
+  background-color: #130f40;
+  margin-top: 50px;
+}
+
+.calculator {
+  border: 1px solid #717377;
+  padding: 20px;
+  border-radius: 16;
+  background-color: transparent;
+  box-shadow:
+    rgba(0, 0, 0, 0.25) 0px 54px 55px,
+    rgba(0, 0, 0, 0.12) 0px -12px 30px,
+    rgba(0, 0, 0, 0.12) 0px 4px 6px,
+    rgba(0, 0, 0, 0.17) 0px 12px 13px,
+    rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+input {
+  width: 320px;
+  border: none;
+  padding: 20px;
+  margin: 10px;
+  background-color: transparent;
+  box-shadow:
+    rgba(0, 0, 0, 0.25) 0px 54px 55px,
+    rgba(0, 0, 0, 0.12) 0px -12px 30px,
+    rgba(0, 0, 0, 0.12) 0px 4px 6px,
+    rgba(0, 0, 0, 0.17) 0px 12px 13px,
+    rgba(0, 0, 0, 0.09) 0px -3px 5px;
+  font-size: 40px;
+  text-align: right;
+  cursor: pointer;
+}
+.calculator button {
+  border: none;
+  width: 60px;
+  height: 60px;
+  margin: 10px;
+  border-radius: 50px;
+  background-color: transparent;
+  color: white;
+  font-size: 20px;
+  box-shadow: -8px -8px 15px;
+}
